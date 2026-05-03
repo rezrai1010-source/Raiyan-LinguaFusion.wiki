@@ -1,4 +1,4 @@
-Welcome to the Raiyans-LinguaFusionfont wiki! 
+Welcome to the Raiyan-LinguaFusion wiki! 
 
 All glyphs in LinguaFusion in Unicode block Basic Latin
 
