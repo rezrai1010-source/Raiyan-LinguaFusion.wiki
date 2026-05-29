@@ -4,4 +4,4 @@ All Unicode Characters in LinguaFusion font in the Unicode block Latin Extended 
 
 All Unicode Characters in LinguaFusion font in the Unicode block Latin Extended B
 
-<img width="1000" height="500" alt="IMG_0218" src="https://github.com/user-attachments/assets/77d6e99e-335a-45d3-85bc-58f9973814e8" />
+<img width="1000" height="200" alt="IMG_0218" src="https://github.com/user-attachments/assets/77d6e99e-335a-45d3-85bc-58f9973814e8" />
